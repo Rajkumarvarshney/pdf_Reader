@@ -1,9 +1,8 @@
 streamlit
-langchain
-langchain-community
-langchain-groq
-pypdf2
-faiss-cpu
+PyPDF2
 python-dotenv
-sentence-transformers
-rank_bm25
+langchain-core
+langchain-community
+langchain-text-splitters
+rank-bm25
+groq
